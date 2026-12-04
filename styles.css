@@ -24,13 +24,12 @@
   --t-18: 1.125rem;
   --t-20: 1.25rem;
   --t-24: 1.5rem;
-  --t-h1: clamp(4rem, 16vw, 11.5rem);
+  --t-h1: clamp(3.5rem, 13vw, 8.5rem);
 
   --radius: 4px;
   --gutter: 24px;
   --margin: 20px;
-  --header-h: 72px;
-  --bar-h: 72px;
+  --header-h: 64px;
 }
 
 /* ---------- base ---------- */
@@ -44,7 +43,6 @@ body {
   font-size: var(--t-16);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
-  padding-bottom: var(--bar-h);
 }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
@@ -80,7 +78,7 @@ a { color: inherit; }
 .wordmark span { color: var(--brand); }
 
 .nav { display: none; }
-.nav ul { display: flex; gap: var(--s-64); margin: 0; padding: 0; list-style: none; }
+.nav ul { display: flex; gap: var(--s-48); margin: 0; padding: 0; list-style: none; }
 .nav li {
   position: relative;
   font-size: var(--t-16);
@@ -138,11 +136,11 @@ a { color: inherit; }
 
 /* 2. primary: yellow call */
 .btn-primary {
-  min-height: 64px;
+  min-height: 56px;
   padding: 0 var(--s-32);
   background: var(--brand);
   color: var(--on-brand);
-  font-size: var(--t-24);
+  font-size: var(--t-20);
   font-weight: 500;
 }
 .btn-primary:hover { background: var(--brand-hover); }
@@ -157,7 +155,7 @@ a { color: inherit; }
   padding-bottom: var(--s-24);
 }
 .hero-media { position: absolute; inset: 0; z-index: -2; }
-.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .hero::before {           /* flat dim, one color — as on the reference */
   content: "";
   position: absolute;
@@ -195,7 +193,7 @@ a { color: inherit; }
 .hero-sub {
   margin: 0;
   padding: var(--s-24);
-  font-size: var(--t-20);
+  font-size: var(--t-18);
   line-height: 1.45;
 }
 .card-action {
@@ -226,18 +224,6 @@ a { color: inherit; }
   color: var(--muted);
 }
 
-/* ---------- mobile sticky call bar ---------- */
-.call-bar {
-  position: fixed;
-  inset: auto 0 0 0;
-  z-index: 20;
-  padding: var(--s-8) var(--margin);
-  padding-bottom: calc(var(--s-8) + env(safe-area-inset-bottom));
-  background: var(--ink);
-  border-top: 1px solid var(--line);
-}
-.call-bar .btn-primary { width: 100%; min-height: 56px; font-size: var(--t-20); }
-
 /* ---------- motion: one subtle load fade ---------- */
 @media (prefers-reduced-motion: no-preference) {
   .reveal { animation: rise 700ms cubic-bezier(.2,.7,.2,1) both; }
@@ -250,14 +236,12 @@ a { color: inherit; }
 
 /* ---------- tablet ---------- */
 @media (min-width: 768px) {
-  :root { --margin: 32px; --header-h: 88px; }
+  :root { --margin: 32px; --header-h: 80px; }
   .hero-card { max-width: 480px; }
 }
 
 /* ---------- desktop ---------- */
 @media (min-width: 1024px) {
-  body { padding-bottom: 0; }
-  .call-bar { display: none; }
   .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
   .nav { display: block; }
   .hero {
@@ -271,7 +255,7 @@ a { color: inherit; }
   .hero-text { grid-column: 1 / span 8; }
   /* the H1 rule runs all the way to the card, like the reference */
   .h1 .l2 { margin-right: 0; }
-  .hero-card { grid-column: 9 / span 4; max-width: none; }
+  .hero-card { grid-column: 9 / span 4; max-width: 400px; justify-self: end; width: 100%; }
   .gallery { padding-block: var(--s-96); }
 }
 @media (max-width: 1023px) {
