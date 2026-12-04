@@ -155,7 +155,6 @@ a { color: inherit; }
 .brand__rule {
   display: flex;
   align-items: center;
-  gap: var(--s-1);
 }
 .brand__rule::before,
 .brand__rule::after {
@@ -164,7 +163,7 @@ a { color: inherit; }
   height: 2px;
   background: currentColor;
 }
-.brand__rule svg { width: 24px; height: 12px; flex: none; }
+.brand__rule svg { width: 20px; height: 15px; flex: none; }
 .brand__trade {
   font-size: var(--t-xs);
   font-weight: 700;
