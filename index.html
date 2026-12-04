@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Elektrikár Prešov | Dávid Belejkanič</title>
+  <meta name="description" content="Elektrikár v Prešove a okolí s 12-ročnou praxou. Nové elektroinštalácie, rozvádzače aj opravy porúch. Zavolajte: 0915 545 180.">
+  <meta name="theme-color" content="#121212">
+  <meta property="og:title" content="Elektrikár Prešov | Dávid Belejkanič">
+  <meta property="og:description" content="Elektroinštalácie, rozvádzače a opravy porúch v Prešove a okolí. 12 rokov praxe.">
+  <meta property="og:image" content="img/hero.webp">
+  <meta property="og:locale" content="sk_SK">
+
+  <link rel="preload" as="image" href="img/hero.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap&subset=latin-ext">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Electrician",
+    "name": "Dávid Belejkanič – elektrikár",
+    "founder": { "@type": "Person", "name": "Dávid Belejkanič" },
+    "telephone": "+421915545180",
+    "image": "img/hero.webp",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Prešov",
+      "addressRegion": "Prešovský kraj",
+      "addressCountry": "SK"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Prešov" },
+      { "@type": "AdministrativeArea", "name": "Okres Prešov" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- 3. Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="wordmark">Dávid <span>Belejkanič</span></div>
+
+      <nav class="nav" aria-label="Sekcie (ukážka)">
+        <ul>
+          <li>Služby</li>
+          <li>Realizácie</li>
+          <li>O mne</li>
+          <li>Kontakt</li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+421915545180">0915 545 180</a>
+        <!-- 4. Secondary CTA -->
+        <a class="btn btn-ghost" href="#galeria">Ukážka práce <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img src="img/hero.webp" width="1828" height="590" fetchpriority="high" decoding="async"
+             alt="Rozvody elektroinštalácie na sadrokartónovej stene v novostavbe pred zaklopením, s inštalačnými krabicami">
+      </div>
+
+      <div class="container">
+        <div class="grid hero-inner">
+          <!-- 1. H1 -->
+          <div class="hero-text reveal">
+            <p class="eyebrow">Elektroinštalácie · Prešov a okolie</p>
+            <h1 class="h1" id="hero-title">
+              <span class="l1">Elektrikár</span>
+              <span class="l2">Prešov</span>
+            </h1>
+          </div>
+
+          <!-- 2. Primary CTA card -->
+          <div class="hero-card reveal reveal-2">
+            <p class="hero-sub">
+              Nová elektroinštalácia v dome či byte, výmena rozvádzača aj oprava poruchy.
+              <strong>12 rokov praxe</strong> — zavolajte a dohodneme termín obhliadky.
+            </p>
+            <div class="card-row">
+              <img class="card-thumb" src="img/detail.webp" width="160" height="160" loading="lazy" decoding="async"
+                   alt="Detail: nové inštalačné krabice s privedenými káblami">
+              <a class="btn btn-primary" href="tel:+421915545180">Zavolať 0915 545 180</a>
+            </div>
+            <p class="card-note">Pracujem v Prešove a v obciach okolo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="galeria" aria-labelledby="galeria-title">
+      <div class="container">
+        <h2 id="galeria-title">Ukážka práce</h2>
+        <figure>
+          <img src="img/hero.webp" width="1828" height="590" loading="lazy" decoding="async"
+               alt="Hotové rozvody silnoprúdu a slaboprúdu vedené v profiloch sadrokartónovej steny">
+          <figcaption>Rozvody v novostavbe pred zaklopením sadrokartónom — káble uložené v profiloch, pripravené krabice pre zásuvky.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      Dávid Belejkanič · elektrikár · Prešov · <a href="tel:+421915545180">0915 545 180</a>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky call bar -->
+  <div class="call-bar">
+    <a class="btn btn-primary" href="tel:+421915545180">Zavolať</a>
+  </div>
+
+</body>
+</html>
