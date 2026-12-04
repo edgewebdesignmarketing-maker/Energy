@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Elektrikár Prešov | Dávid Belejkanič</title>
   <meta name="description" content="Elektrikár v Prešove a okolí s 12-ročnou praxou. Nové elektroinštalácie, rozvádzače aj opravy porúch. Zavolajte: 0915 545 180.">
-  <meta name="theme-color" content="#141210">
+  <meta name="theme-color" content="#0E0E0F">
   <meta property="og:title" content="Elektrikár Prešov | Dávid Belejkanič">
   <meta property="og:description" content="Elektroinštalácie, rozvádzače a opravy porúch v Prešove a okolí. 12 rokov praxe.">
   <meta property="og:image" content="img/hero.webp">
@@ -14,7 +14,7 @@
   <link rel="preload" as="image" href="img/hero.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
@@ -40,53 +40,51 @@
 </head>
 <body>
 
-  <!-- 3. Header -->
   <header class="site-header">
     <div class="wrap">
-      <div class="wordmark">Dávid <span>Belejkanič</span></div>
+      <div class="wordmark">Dávid Belejkanič<small>Elektrikár</small></div>
 
       <nav class="nav" aria-label="Sekcie (ukážka)">
         <ul>
+          <li>O mne</li>
           <li>Služby</li>
           <li>Realizácie</li>
-          <li>O mne</li>
           <li>Kontakt</li>
         </ul>
       </nav>
 
-      <div class="header-actions">
-        <a class="header-phone" href="tel:+421915545180">0915 545 180</a>
-        <!-- 4. Secondary CTA -->
-        <a class="btn btn-ghost" href="#realizacie">Pozrieť realizácie <span class="arrow" aria-hidden="true">⟶</span></a>
-      </div>
+      <a class="btn btn-primary header-call" href="tel:+421915545180">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+        <span class="long">+421 915 545 180</span><span class="short">0915 545 180</span>
+      </a>
     </div>
   </header>
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-media">
-        <img src="img/hero.webp" width="1822" height="1376" fetchpriority="high" decoding="async"
-             alt="Rozvody elektroinštalácie v novostavbe v Prešove – káble vedené v profiloch sadrokartónovej steny pred zaklopením">
+        <img src="img/hero.webp" width="1834" height="1380" fetchpriority="high" decoding="async"
+             alt="Rozvody elektroinštalácie v novostavbe – káble vedené v profiloch sadrokartónovej steny, pripravené inštalačné krabice">
       </div>
 
-      <div class="wrap">
-        <div class="grid hero-inner">
-          <!-- 1. H1 -->
-          <div class="hero-text reveal">
-            <h1 class="h1" id="hero-title">
-              <span class="l1">Elektrikár</span>
-              <span class="l2">Prešov</span>
-            </h1>
-          </div>
+      <div class="hero-content wrap">
+        <div class="hero-meta">
+          <p class="kicker">Prešov · Slovensko</p>
+          <p class="kicker">12 rokov praxe</p>
+        </div>
 
-          <!-- 2. Primary CTA card -->
-          <div class="hero-card reveal reveal-2">
-            <p class="hero-sub">Elektroinštalácie, rozvádzače a opravy porúch v&nbsp;Prešove a okolí. 12&nbsp;rokov praxe.</p>
-            <div class="card-action">
-              <a class="btn btn-primary" href="tel:+421915545180">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
-                Zavolať
-              </a>
+        <div class="hero-main reveal">
+          <p class="kicker services">Elektroinštalácie · Rozvádzače · Poruchy</p>
+          <h1 class="h1" id="hero-title">
+            <span class="l1">Elektrikár</span>
+            <span class="l2">Prešov</span>
+          </h1>
+
+          <div class="hero-bottom">
+            <p class="hero-sub">Nové rozvody v dome či byte, výmena rozvádzača aj oprava poruchy — v&nbsp;Prešove a okolí, s&nbsp;12&nbsp;rokmi praxe.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+421915545180">Zavolať <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="#realizacie">Realizácie</a>
             </div>
           </div>
         </div>
@@ -95,11 +93,12 @@
 
     <section class="gallery" id="realizacie" aria-labelledby="realizacie-title">
       <div class="wrap">
+        <p class="kicker services">Z mojej práce</p>
         <h2 id="realizacie-title">Realizácie</h2>
         <figure>
-          <img src="img/realizacia-1.webp" width="1828" height="590" loading="lazy" decoding="async"
-               alt="Silnoprúdové a slaboprúdové rozvody vedené v profiloch sadrokartónovej steny, pripravené inštalačné krabice">
-          <figcaption>Rozvody v novostavbe pred zaklopením sadrokartónom — káble uložené v profiloch, pripravené krabice pre zásuvky.</figcaption>
+          <img src="img/realizacia-1.webp" width="1822" height="1376" loading="lazy" decoding="async"
+               alt="Rozvody elektroinštalácie vedené v profiloch sadrokartónovej steny pred zaklopením">
+          <figcaption>Rozvody v novostavbe pred zaklopením sadrokartónom.</figcaption>
         </figure>
       </div>
     </section>
