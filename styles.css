@@ -134,43 +134,10 @@ a { color: inherit; }
 }
 
 .brand {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: var(--s-1);
-  padding-block: var(--s-1);
-  color: var(--c-brand);
-  text-decoration: none;
-  line-height: 1;
+  display: block;
+  border-radius: var(--radius);
 }
-.brand__name {
-  font-family: var(--f-text);
-  font-size: var(--t-lg);
-  font-weight: 700;
-  font-style: italic;
-  letter-spacing: -0.01em;
-  line-height: 1.15;
-  padding-inline: var(--s-1);
-}
-.brand__rule {
-  display: flex;
-  align-items: center;
-}
-.brand__rule::before,
-.brand__rule::after {
-  content: "";
-  flex: 1;
-  height: 2px;
-  background: currentColor;
-}
-.brand__rule svg { width: 20px; height: 15px; flex: none; }
-.brand__trade {
-  font-size: var(--t-xs);
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-.brand:hover { color: var(--c-brand-hover); }
+.brand img { width: auto; height: 64px; }
 
 .header__phone {
   display: flex;
