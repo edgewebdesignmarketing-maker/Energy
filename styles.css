@@ -160,7 +160,7 @@ a { color: inherit; }
 
 .hero-content {
   position: relative;
-  margin-top: calc(var(--s-64) * -1);  /* H1 overlaps the photo's lower edge on phones */
+  margin-top: calc(-30vw - 32px);  /* phones/tablet: H1 starts ~2/3 up the photo (photo height = 75.2vw) */
   padding-bottom: var(--s-48);
 }
 .hero-meta { display: none; }
