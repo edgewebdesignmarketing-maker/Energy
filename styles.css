@@ -266,22 +266,39 @@ a { color: inherit; }
 }
 }
 
-/* Photo strip (sketch #4) — mobile: swipeable row */
+/* Photo strip (sketch #4) — slow continuous drift to the right.
+   The track holds the photos twice; moving it by exactly one set (-50% → 0)
+   makes the loop seamless. */
 .strip {
-  display: flex;
-  gap: var(--s-3);
+  --card: 72vw;
+  --card-gap: var(--s-3);
+  --drift: 60s;
   margin: var(--s-6) 0 0;
-  padding: 0 var(--margin);
-  list-style: none;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding-inline: var(--margin);
-  scrollbar-width: none;
+  overflow: hidden;
 }
-.strip::-webkit-scrollbar { display: none; }
+.strip__track {
+  display: flex;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  animation: drift var(--drift) linear infinite;
+}
+.strip:hover .strip__track,
+.strip:focus-within .strip__track { animation-play-state: paused; }
+@keyframes drift {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
 .strip__item {
-  flex: 0 0 72%;
-  scroll-snap-align: start;
+  flex: 0 0 var(--card);
+  padding-right: var(--card-gap);
+}
+/* No motion wanted: static, swipeable row with the photos once */
+@media (prefers-reduced-motion: reduce) {
+  .strip { overflow-x: auto; scrollbar-width: none; }
+  .strip__track { animation: none; padding-left: var(--margin); }
+  .strip__item[aria-hidden="true"] { display: none; }
 }
 .strip__item figure { margin: 0; }
 .strip__item img {
@@ -335,17 +352,12 @@ a { color: inherit; }
   .cta { margin-top: var(--s-5); }
   .services { justify-content: center; font-size: var(--t-base); }
 
-  /* Strip bleeds off both edges */
+  /* Same card size as the static layout: 4 cards across 128vw */
   .strip {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: var(--s-4);
-    width: 128vw;
-    margin-left: -14vw;
-    padding: 0;
-    overflow: visible;
+    --card: calc(32vw - 18px);
+    --card-gap: var(--s-4);
+    --drift: 50s;
   }
-  .strip__item { flex: none; }
 
 }
 
